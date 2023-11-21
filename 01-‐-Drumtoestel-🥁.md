@@ -1,4 +1,7 @@
-Ik vond het nog erg moeilijk te volgen, maar ik snapte wel ongeveer waarom je  bepaalde code schreef. Ik heb ook comments erbij gezet waarbij het duidelijker word wat er met die code word gedaan.
+> 21 nov 2023
+Bij de eerste challenge hebben we een drumstel voor toetsen gemaakt. Met javascript hebben we de class voor het laten zien op welke toets je drukt toegevoegd en verwijderd.
+
+<br>Ik vond het nog erg moeilijk te volgen, maar ik snapte wel ongeveer waarom je  bepaalde code schreef. Ik heb ook comments erbij gezet waarbij het duidelijker word wat er met die code word gedaan.
 
 ## Script code
 ```   
