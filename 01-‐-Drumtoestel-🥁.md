@@ -1,0 +1,1 @@
+Ik vond het nog erg moeilijk te volgen, maar ik snapte wel ongeveer waarom je  bepaalde code schreef. Ik heb ook comments erbij gezet waarbij het duidelijker word wat er met die code word gedaan.
