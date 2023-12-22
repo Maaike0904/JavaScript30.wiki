@@ -5,7 +5,7 @@ Bij de eerste challenge hebben we een drumstel voor toetsen gemaakt. Met javascr
 <br>Ik vond het nog erg moeilijk te volgen, maar ik snapte wel ongeveer waarom je  bepaalde code schreef. Ik heb ook comments erbij gezet waarbij het duidelijker word wat er met die code word gedaan.
 
 ## Script code
-```   
+```JS   
 <script>
       function playSound(e) {
         const audio = document.querySelector(`audio[data-key="${e.keyCode}"]`);
@@ -29,7 +29,7 @@ Bij de eerste challenge hebben we een drumstel voor toetsen gemaakt. Met javascr
 </script>
 ```
 ## CSS code
-````
+````CSS
 .key {
   border: 0.4rem solid black;
   border-radius: 0.5rem;
