@@ -1,1 +1,1 @@
-Welcome to the JavaScript30 wiki!
+Bekijk [hier](https://github.com/Maaike0904/JavaScript30/wiki/01-%E2%80%90-Drumtoestel-%F0%9F%A5%81) de eerste challenge
